@@ -11,13 +11,14 @@ monitor glows with `asdfghjkl;;;;`, two keycaps sit knocked crooked
 under its toes, and one loose `;` keycap is stuck to its cheek —
 the denial is not holding up.
 
-`main.py` (Python + PIL, no network, no external assets) draws the
-scene from flat shapes at 2x and downscales it, writing a
+`main.ts` (Node standard library only — a hand-written rasterizer,
+stroke font, and PNG encoder; no network, no external assets) draws
+the scene from flat shapes at 2x and downscales it, writing a
 deterministic 1024x1024 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png`
 (default `/output/entry.png`).
 
 Run it:
 
 ```sh
-python3 -P -s main.py
+node main.ts
 ```
